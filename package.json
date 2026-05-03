@@ -13,6 +13,6 @@
   },
   "homepage": "https://github.com/xatu/fruitapp-backend-serveless#readme",
   "dependencies": {
-    "uuid": "^3.3.2"
+    "uuid": "^14.0.0"
   }
 }
